@@ -11,7 +11,6 @@ class InvalidMarksException extends Exception {
 public class StudentMark {
     static final int PASS_MARK = 40;
 
-    // Throws the custom exception if marks are outside 0-100
     static void checkResult(int marks) throws InvalidMarksException {
         if (marks < 0 || marks > 100) {
             throw new InvalidMarksException("Marks must be between 0 and 100. You entered: " + marks);
